@@ -4,7 +4,7 @@
 
 The following is the output of git log --oneline:
 
-
+3bf9e45 – Added study log and beginner mistakes.
 457b11d (HEAD -> tracking-changes-study-notes-week1-21) Expand CSS notes with box model and flexbox
 ee4b253 Expand HTML study notes with examples
 9da57f0 (origin/tracking-changes-with-git-week1-21) Add initial HTML and CSS study notes
@@ -34,6 +34,11 @@ form elements and semantic HTML tags and some examples.
 
 Updated css-notes.md by adding the CSS box model,
 positioning and Flexbox properties.
+
+### Commit 4: Add Git commit history and beginner mistakes.
+Created study-log.md to document the Git commit history,
+explain each commit, and describe two common beginner
+mistakes and how to avoid them.  
 
 ## 3. Common Beginner Mistakes in Git
 
