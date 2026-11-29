@@ -26,3 +26,26 @@ It is used to create the structure of web pages.
 - Ordered list: Uses <ol>.
 - Unordered list: Uses <ul>.
 - List item: Uses <li>.
+
+5. HTML Forms
+
+HTML forms are used to collect user input.
+
+Common form elements:
+
+- <form>: Creates a form.
+- <input>: Accepts user input.
+- <label>: Defines an input label.
+- <button>: Creates a clickable button.
+
+6. Semantic HTML
+
+Semantic elements clearly describe their meaning.
+
+Examples:
+
+- <header>
+- <nav>
+- <main>
+- <section>
+- <footer>
