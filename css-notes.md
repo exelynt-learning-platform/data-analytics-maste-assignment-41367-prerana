@@ -1,0 +1,27 @@
+CSS Study Notes
+
+1. What is CSS?
+
+CSS stands for Cascading Style Sheets.
+It is used to style and design HTML web pages.
+
+2. Types of CSS
+
+- Inline CSS
+- Internal CSS
+- External CSS
+
+3. CSS Selectors
+
+- Element selector: Selects HTML elements.
+- Class selector: Selects elements using a class.
+- ID selector: Selects an element using an ID.
+
+4. Common CSS Properties
+
+- color: Changes text color.
+- background-color: Changes background color.
+- font-size: Changes text size.
+- margin: Adds space outside an element.
+- padding: Adds space inside an element.
+- border: Adds a border.
