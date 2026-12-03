@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and sensitive configuration
+.env
+.env.*
+
+# Raw survey exports - may contain confidential participant data
+data/raw/*
+!data/raw/.gitkeep
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
+Thumbs.db
